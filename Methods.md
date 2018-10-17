@@ -1,4 +1,3 @@
-# Methods
 The following is a list of methods implemented in FruityDC. 
 <br>
 Any website can be used as a method, but on FruityDC, only a sample of popular websites will be included as Core. 
