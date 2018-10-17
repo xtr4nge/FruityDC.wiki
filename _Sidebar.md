@@ -1,7 +1,7 @@
 # FruityDC
 [Home](https://github.com/xtr4nge/FruityDC/wiki)
 <br>
-[Methods](https://github.com/xtr4nge/FruityDC/wiki)
+[Methods](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
 [Servers](https://github.com/xtr4nge/FruityDC/wiki)
 <br>
@@ -11,21 +11,21 @@
 <br>
 
 # Methods List
-[Youtube](https://github.com/xtr4nge/FruityDC/wiki)
+[Youtube](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[Google Sites](https://github.com/xtr4nge/FruityDC/wiki)
+[Google Sites](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[Google Drive](https://github.com/xtr4nge/FruityDC/wiki)
+[Google Drive](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[Google Maps](https://github.com/xtr4nge/FruityDC/wiki)
+[Google Maps](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[Google Search](https://github.com/xtr4nge/FruityDC/wiki)
+[Google Search](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[Github](https://github.com/xtr4nge/FruityDC/wiki)
+[Github](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[DF Google](https://github.com/xtr4nge/FruityDC/wiki)
+[DF Google](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[DF Amazon](https://github.com/xtr4nge/FruityDC/wiki)
+[DF Amazon](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
-[TXT](https://github.com/xtr4nge/FruityDC/wiki)
+[TXT](https://github.com/xtr4nge/FruityDC/wiki/Methods)
 <br>
